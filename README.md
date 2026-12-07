@@ -2,7 +2,7 @@
 
 轻量、原生的 macOS 悬浮待办应用。本仓库仅提供安装包和版本说明，不包含应用源码。
 
-## 下载 v1.5 Universal（构建 11）
+## 下载 v1.5 Universal（构建 12）
 
 [下载 GlassToDo-1.5-universal.dmg](https://github.com/Charles-ShiZ/GlassToDo-Release/releases/download/v1.5/GlassToDo-1.5-universal.dmg)
 
@@ -15,5 +15,5 @@
 GlassToDo-1.5-universal.dmg 的 SHA-256：
 
 ```
-962e67cc0172b931a085f4d853588f3d26d106d8dace5c44a940162b85170a5c
+faf31eadf8e1227a2c5d65c916fa9050459c4279aaba5a6c29a0a0951b3dcf44
 ```
