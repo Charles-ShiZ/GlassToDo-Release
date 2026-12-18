@@ -1,9 +1,26 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>GlassToDo</title>
         <sparkle:bundleIdentifier>com.glasstodo.mac</sparkle:bundleIdentifier>
+        <item>
+            <title>1.6.1</title>
+            <pubDate>Fri, 18 Dec 2026 18:28:03 +0800</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## GlassToDo 1.6.1（构建 16）
+
+- 修复 macOS 12 上从其他窗口切回悬浮待办时，单击分组标题偶尔无法展开或收起的问题。
+- 扩大分组箭头和标题的点击范围，减少点在边缘时的漏点，保持原有列表间距。
+
+支持 macOS 12 Monterey 及以上，兼容 Apple 芯片和 Intel Mac。
+]]></description>
+            <enclosure url="https://github.com/Charles-ShiZ/GlassToDo-Release/releases/download/v1.6.1/GlassToDo-1.6.1-16-universal.dmg" length="8997486" type="application/octet-stream" sparkle:edSignature="XdT2r5K3s3zkmIHVq9H+JqsKp8L+ikC+RQMgQW2UCpeXCyKORPZ9f5C1FoOldkicj2JLUw6ipOmkF86siYC1Dw=="/>
+        </item>
         <item>
             <title>1.6</title>
             <pubDate>Wed, 16 Dec 2026 09:55:36 +0800</pubDate>
@@ -18,10 +35,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - 支持 macOS 12 Monterey，适配悬浮窗、专注计时、开机启动和使用教程。
 - 已激活的设备每 30 天复核一次授权。网络暂时不可用时仍可继续使用，恢复联网后再复核。
 ]]></description>
-            <enclosure url="https://github.com/Charles-ShiZ/GlassToDo-Release/releases/download/v1.6/GlassToDo-1.6-15-universal.dmg" length="8989638" type="application/octet-stream" sparkle:edSignature="K9KYHiHolB3ECxQAra2slEUcrOUFYtXYRUkQS8c0b//BFpGOouE66Iqaer7Glvjx5f9A7MI/vvRLhGLETrwcBw=="></enclosure>
+            <enclosure url="https://github.com/Charles-ShiZ/GlassToDo-Release/releases/download/v1.6/GlassToDo-1.6-15-universal.dmg" length="8989638" type="application/octet-stream" sparkle:edSignature="K9KYHiHolB3ECxQAra2slEUcrOUFYtXYRUkQS8c0b//BFpGOouE66Iqaer7Glvjx5f9A7MI/vvRLhGLETrwcBw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: bNduf2FyEULwTpq+Wf/52WiaCSfCSJG282JoVl238/eRf8ZQ2SvlGUPurLz7YfIr1GU/b72AxcfOoVCJpwRVBA==
-length: 1789
+</rss>
+<!-- sparkle-signatures:
+edSignature: suZc7oWs0E19Qd2C9w1QyRo1YJxbRb6ZmBGNu+prFRETXWMXtAMsri3lILYbDzdBumcDWpTzzSUx+3a+10qZBQ==
+length: 2823
 -->
