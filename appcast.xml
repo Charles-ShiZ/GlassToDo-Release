@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>GlassToDo</title>
         <sparkle:bundleIdentifier>com.glasstodo.mac</sparkle:bundleIdentifier>
         <item>
+            <title>1.6.2</title>
+            <pubDate>Fri, 18 Dec 2026 23:15:15 +0800</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## GlassToDo 1.6.2（构建 17）
+
+- 开启自动检查后，每次启动 GlassToDo 都会立即检查更新，此后每小时检查一次。
+- 支持 CNB 和 GitHub 双源自动切换，减少单个站点访问不畅对检查和下载的影响。
+- 发现新版本时，待办面板左上角会常显齿轮和红点。点击齿轮，即可在设置顶部查看版本并更新。选择「稍后」保留提示，跳过该版本后仍可手动检查。
+
+支持 macOS 12 Monterey 及以上，兼容 Apple 芯片和 Intel Mac。
+]]></description>
+            <enclosure url="https://github.com/Charles-ShiZ/GlassToDo-Release/releases/download/v1.6.2/GlassToDo-1.6.2-17-universal.dmg" length="9042313" type="application/octet-stream" sparkle:edSignature="ffKq0CQ1/EAIj4bmAHVHRs6hhgGrJHAowOZOd1JCtXD7nOica21vPOq7JtPqyvkQxugTi5gSDxg8TF1BBksIAQ=="/>
+        </item>
+        <item>
             <title>1.6.1</title>
             <pubDate>Fri, 18 Dec 2026 18:28:03 +0800</pubDate>
             <sparkle:version>16</sparkle:version>
@@ -40,6 +56,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: suZc7oWs0E19Qd2C9w1QyRo1YJxbRb6ZmBGNu+prFRETXWMXtAMsri3lILYbDzdBumcDWpTzzSUx+3a+10qZBQ==
-length: 2823
+edSignature: /UDWb6i4hhzokUQomZ0DSWmgCUd+DC/DgN2+fVFyHoRxdBoYPc/TKX4JEB0PGcxiP20fIAgOm4RSL00yOIuXAw==
+length: 4056
 -->
